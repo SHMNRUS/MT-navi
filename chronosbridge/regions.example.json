@@ -1,0 +1,18 @@
+{
+  "regions": [
+    {
+      "id": "moscow",
+      "name": "Москва и область",
+      "url": "https://github.com/YOUR_NAME/YOUR_REPO/releases/download/maps-1/moscow.pmtiles",
+      "size_mb": 420,
+      "sha256": ""
+    },
+    {
+      "id": "spb",
+      "name": "Санкт-Петербург и область",
+      "url": "https://github.com/YOUR_NAME/YOUR_REPO/releases/download/maps-1/spb.pmtiles",
+      "size_mb": 300,
+      "sha256": ""
+    }
+  ]
+}
